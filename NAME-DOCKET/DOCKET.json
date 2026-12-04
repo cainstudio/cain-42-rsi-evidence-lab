@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.name.docket.v1",
+ "claim": "CAIN-42 is an AGI-RSI superorganism",
+ "verdict": "NOT_PROVEN_UNQUALIFIED",
+ "rule": "No term may be ranked above its weakest evidence. The unqualified name is not proven.",
+ "scoped_claim": "CAIN-42 is an AGI-RSI superorganism only in the scoped sense of governed collective correctness under Byzantine error (E356); AGI is not established and RSI is experimental.",
+ "components": [
+  {
+   "term": "CAIN-42",
+   "status": "SUPPORTED",
+   "meaning": "the entity and the runtime exist",
+   "evidence": [
+    "docs/legal/FIRME_AI_CORPORATION_MEMORY.json",
+    "docs/strategy/CAIN-42-CANONICAL-DEFINITION.md"
+   ],
+   "limit": "identity, not capability"
+  },
+  {
+   "term": "AGI",
+   "status": "NOT_ESTABLISHED",
+   "evidence": [
+    "E280 ARC-AGI-2: 47/1,000 training, 0/120 public",
+    "FRD-1 plateau: no capability gain since CSP-2",
+    "0 external attestations",
+    "no third-party AGI benchmark"
+   ],
+   "falsifier": "a third-party AGI benchmark at human level, plus an external reviewer"
+  },
+  {
+   "term": "RSI",
+   "status": "EXPERIMENTAL",
+   "evidence": [
+    "bounded positives: E129, E135, E202",
+    "negatives: E145, E146, E152, E163, E183-E185, E201, E203",
+    "FRD-1 plateau",
+    "RSI-PD-1, RSI-SEL-1, RSI-REP-1"
+   ],
+   "falsifier": "compounding beyond two steps at a matched budget, replicated outside this team"
+  },
+  {
+   "term": "superorganism",
+   "status": "SCOPED_ONLY",
+   "evidence": [
+    "E356: colony 40/48 vs single 0/48 (scoped collective correctness)",
+    "E155: general superorganism claim NOT supported",
+    "E363: the audit needs its own independent majority",
+    "E370: doctrine v2"
+   ],
+   "falsifier": "general research superiority, which E155 tested and did not find"
+  }
+ ],
+ "measured": {
+  "cladder": {
+   "n": 10560,
+   "cain_solved": 9934,
+   "obs_solved": 6645,
+   "cain_accuracy": 0.9407,
+   "dataset_sha256": "59ecdc5ac2a6b4583b798b1aaf7bab3744316762769325adea69317ac1b4ae40"
+  },
+  "arc_agi_2": {
+   "train_solved": 47,
+   "train_total": 1000,
+   "public_solved": 0,
+   "public_total": 120
+  }
+ },
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-04T14:46:54.239810Z"
+}
