@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.frontier.cladder.manifest.v1",
+ "files": {
+  "ROWS.jsonl": "d1fee9e0f1fef928065532d29d9163854758ef04a4af4936dd18677f681f9ada",
+  "SUMMARY.json": "f3826640c0103c33198fd4ed2db846b5255778961c446016b8069c95d30264f8",
+  "PROVENANCE.json": "39d8086010dbc62adc210e5c2b8f8f6186726ba7e16e6b29ba8104e4a724974d"
+ }
+}
