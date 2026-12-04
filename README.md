@@ -1,3 +1,5 @@
+> **New here? Start with `RSI-LAB.md`.** It gives 10-minute, 1-hour, 1-day and deep-dive paths through the record.
+
 # CAIN-42 — RSI Lab
 
 A public lab for **recursive-self-improvement evidence**: what was claimed, what was
