@@ -54,3 +54,7 @@ Team: Vincent Noriega (founder) and his two co-founders — never a one-person e
 - `SUBMIT.md` — leaderboard packet, **not submitted**.
 - `RERUN-PACKET.md` — what an external CLadder rerun needs (and what E280 cannot give).
 - `PER-TASK-ROWS.md` — why a benchmark total without rows is not checkable.
+
+## Plain English
+
+- `PLAIN-ENGLISH.md` — what the scoped name actually means, with the analogy and the limits.
