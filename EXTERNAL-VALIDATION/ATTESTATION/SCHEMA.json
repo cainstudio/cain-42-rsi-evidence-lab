@@ -1,0 +1,22 @@
+{
+  "schema": "cain42.external-review.v1",
+  "fields": {
+    "reviewer_name": "string",
+    "reviewer_affiliation": "string",
+    "independent_of_cain": "boolean (must be true)",
+    "scope": "array of claim ids",
+    "rerun_performed": "boolean",
+    "rerun_evidence_sha256": "string",
+    "verdict": "PASS | FAIL",
+    "notes": "string",
+    "signed_at": "ISO-8601 UTC",
+    "public_key_b64": "Ed25519 public key",
+    "signature_b64": "Ed25519 over canonical JSON without this field"
+  },
+  "rules": [
+    "The reviewer must not be an author of CAIN-42 or FIRME AI CORPORATION.",
+    "A FAIL is published unedited beside the claim.",
+    "A signature proves the reviewer signed; it does not by itself prove the reviewer is qualified.",
+    "The attestation is verified against the reviewer's public key, not ours."
+  ]
+}

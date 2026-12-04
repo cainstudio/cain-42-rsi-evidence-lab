@@ -1,0 +1,14 @@
+{
+  "schema": "cain42.external-review.v1",
+  "reviewer_name": "",
+  "reviewer_affiliation": "",
+  "independent_of_cain": true,
+  "scope": ["CLADDER-1", "ARC2-1", "RSI-PD-1", "RSI-SEL-1", "RSI-REP-1"],
+  "rerun_performed": true,
+  "rerun_evidence_sha256": "",
+  "verdict": "PASS",
+  "notes": "",
+  "signed_at": "",
+  "public_key_b64": "",
+  "signature_b64": ""
+}

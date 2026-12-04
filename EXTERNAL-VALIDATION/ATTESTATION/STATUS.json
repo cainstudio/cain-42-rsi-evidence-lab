@@ -1,0 +1,7 @@
+{
+  "schema": "cain42.external-review.status.v1",
+  "status": "OPEN",
+  "attestations_obtained": 0,
+  "last_checked": "2026-12-04",
+  "note": "No external reviewer has signed. This file is updated only when a signed attestation is received and verified."
+}

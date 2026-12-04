@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.frontier.arc2.manifest.v1",
+ "files": {
+  "ROWS.jsonl": "256ed81b334cd63c6b057febc6a11ae8b0346d13cd95824b1bffb88a9a7d993b",
+  "SUMMARY.json": "ce336c0c4a7fd0d6fc2272fb21795d854d9aaf7a312956c3ecca28f1d93564b3",
+  "PROVENANCE.json": "64b5347e67c97549f50649af788e4e6caab1f63635bfd29624de06f0999c1b5d",
+  "arc_agi_2_main.zip": "270f2ef8adafa0d0df099a9335d6ff27f25838de75af3ce778e4c872228b9958"
+ }
+}

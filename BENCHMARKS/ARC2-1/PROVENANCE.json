@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.frontier.arc2.reexecution.v1",
+ "study": "ARC2-1",
+ "executed_at": "2026-12-04T15:02:39.499260Z",
+ "dataset": "ARC-AGI-2 (official), 120 public evaluation + 1,000 training",
+ "dataset_sha256": "270f2ef8adafa0d0df099a9335d6ff27f25838de75af3ce778e4c872228b9958",
+ "engine": "cain/cain2027/e280/arc2_symbolic_dsl.py::eval_arc2_object_dsl_split",
+ "evaluation": {
+  "total": 120,
+  "solved": 0
+ },
+ "training": {
+  "total": 1000,
+  "solved": 47
+ },
+ "model_calls": 0,
+ "note": "Same frozen engine and dataset as E280; adds per-task rows. Not a new preregistration.",
+ "limit": "Symbolic object-DSL, not a neural model. 0 model calls. Same team. 0 external attestations."
+}

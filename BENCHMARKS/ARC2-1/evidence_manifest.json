@@ -1,0 +1,41 @@
+{
+ "bundle": "ARC2-1",
+ "files": {
+  "RESULTS.md": {
+   "sha256": "4ae32d37f9d4b4b438bc8735f37e61dd0ab97c8412d9544ab189b461caf86a68",
+   "bytes": 916
+  },
+  "ROWS.jsonl": {
+   "sha256": "256ed81b334cd63c6b057febc6a11ae8b0346d13cd95824b1bffb88a9a7d993b",
+   "bytes": 65200
+  },
+  "SUMMARY.json": {
+   "sha256": "ce336c0c4a7fd0d6fc2272fb21795d854d9aaf7a312956c3ecca28f1d93564b3",
+   "bytes": 967
+  },
+  "PROVENANCE.json": {
+   "sha256": "64b5347e67c97549f50649af788e4e6caab1f63635bfd29624de06f0999c1b5d",
+   "bytes": 689
+  },
+  "MANIFEST.json": {
+   "sha256": "1f5b05e7f01d104e733465fb45f95cc5793e008ec33c14af97dff16b8b5a8599",
+   "bytes": 415
+  },
+  "arc_agi_2_main.zip": {
+   "sha256": "270f2ef8adafa0d0df099a9335d6ff27f25838de75af3ce778e4c872228b9958",
+   "bytes": 646025
+  },
+  "verify_arc2_rows_offline.py": {
+   "sha256": "2d9562e55edc775d24689efb2ab1ba38901bf5fbfa3e0a3de40d7fb828c1c881",
+   "bytes": 1926
+  },
+  "MERKLE_ROOT.txt": {
+   "sha256": "c4af0634e9d118fa027313fa1246c1063dcf3a2eadb3be246ac3fedf0166cd93",
+   "bytes": 65
+  }
+ },
+ "public_key_b64": "9ZO3hix6Zd1VmzZtSuRTXG9xAfGRaF6i/iVnOlMKgJg=",
+ "fingerprint_sha256": "90cb0dd5d4270600bde9d282ddca8374dd919bd0cfe3b5106a79e4ca14d1307a",
+ "content_merkle_root": "69533630f5d9f7fd02644c0361d2b5f8b46be5090b484e324f0373e3a43a8ddf",
+ "signature_b64": "PXmFrSX/ZBay/kcxgb8S9jHysKb3OoX2xa60BYSsmvkJfMxdWxmvLTgA/Qb76wDUoKsNi1v+aI6/HQnPyosQCw=="
+}
