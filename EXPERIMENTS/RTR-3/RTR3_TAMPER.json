@@ -1,0 +1,62 @@
+{
+ "total": 8,
+ "rejected": 8,
+ "cases": [
+  {
+   "case": "verdict_flip",
+   "rejected": true,
+   "tail": [
+    "SUMMARY: 108/109 checks passed"
+   ]
+  },
+  {
+   "case": "row_primary",
+   "rejected": true,
+   "tail": [
+    "SUMMARY: 108/109 checks passed"
+   ]
+  },
+  {
+   "case": "hypothesis_status",
+   "rejected": true,
+   "tail": [
+    "SUMMARY: 105/109 checks passed"
+   ]
+  },
+  {
+   "case": "arm_mean",
+   "rejected": true,
+   "tail": [
+    "SUMMARY: 107/109 checks passed"
+   ]
+  },
+  {
+   "case": "salt",
+   "rejected": true,
+   "tail": [
+    "SUMMARY: 107/109 checks passed"
+   ]
+  },
+  {
+   "case": "memory_hash",
+   "rejected": true,
+   "tail": [
+    "SUMMARY: 108/110 checks passed"
+   ]
+  },
+  {
+   "case": "drop_file",
+   "rejected": true,
+   "tail": [
+    "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/rtr3-clean-nbjej80c/b/LIMITATIONS.md'"
+   ]
+  },
+  {
+   "case": "manifest_hash",
+   "rejected": true,
+   "tail": [
+    "SUMMARY: 106/109 checks passed"
+   ]
+  }
+ ]
+}

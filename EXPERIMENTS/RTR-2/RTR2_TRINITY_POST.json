@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.rtr2.trinity-post.v1",
+ "checked_at": "2026-12-04T15:10:06Z",
+ "falsework": {
+  "grade": "REAL",
+  "findings": 0
+ },
+ "keystone": {
+  "ok": true,
+  "violations": []
+ },
+ "proofloop": {
+  "exit": 0,
+  "tail": [
+   "PASS all_statuses_legal",
+   "",
+   "SUMMARY: 78/78 checks passed"
+  ],
+  "network": "NET_BLOCKED"
+ },
+ "passed": true
+}

@@ -1,0 +1,13 @@
+{
+ "G01_prereg_frozen": "PASS",
+ "G02_salt_commitment": "PASS",
+ "G03_equal_n": "PASS",
+ "G04_power": "PASS",
+ "G05_memory_chains": "PASS",
+ "G06_no_rejected_writes": "PASS",
+ "G07_negative_preserved": "PASS",
+ "G08_tamper": "PENDING",
+ "G09_offline_verify": "PENDING",
+ "G10_public_sync": "PENDING",
+ "G11_zero_model_calls": "PASS"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "cain42.rtr2.publication.v1",
+  "seal": "OMEGA-000001921",
+  "pages": [
+    "/rtr2.html",
+    "/rtr2-snapshot.json",
+    "/verify-rtr2.html"
+  ],
+  "surfaces": [
+    "clawx-site",
+    "platform-gateway/frontend",
+    "integrations/huggingface-space"
+  ],
+  "square": "SQ10.related",
+  "bundle": "https://clawx.click/evidence/rtr2-capacity-ceiling-2026-12-04/"
+}

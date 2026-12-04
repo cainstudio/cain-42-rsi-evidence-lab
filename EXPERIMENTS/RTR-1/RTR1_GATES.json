@@ -1,0 +1,19 @@
+{
+ "G01_prereg_frozen_before_run": "PASS",
+ "G02_salt_commitment": "PASS",
+ "G03_equal_n_all_arms": "PASS",
+ "G04_engine_hash_matches_freeze": "PASS",
+ "G05_two_identities": "PASS",
+ "G06_power_decision_grade": "PARTIAL",
+ "G07_governed_memory_chains": "PASS",
+ "G07b_no_rejected_writes": "PASS",
+ "G08_poison_rejected": "PASS",
+ "G09_negative_preserved": "FAIL",
+ "G10_no_sealed_leakage": "PASS",
+ "G11_tamper_suite": "PENDING",
+ "G12_offline_verification": "PENDING",
+ "G13_public_sync": "PENDING",
+ "G14_retention_is_the_only_difference": "PASS",
+ "G15_resource_accounting": "PARTIAL",
+ "G16_zero_model_calls": "PASS"
+}

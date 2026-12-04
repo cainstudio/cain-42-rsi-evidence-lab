@@ -1,0 +1,26 @@
+{
+ "schema": "cain42.rtr2.deviations.v1",
+ "deviations": [
+  {
+   "id": "D1",
+   "when": "pre-result, after ~44 checkpoint rows",
+   "what": "the first campaign crashed on a transient sqlite3 disk I/O error; the campaign restarts with per-row checkpoints and 12 workers",
+   "row_changed": false,
+   "threshold_changed": false
+  },
+  {
+   "id": "D2",
+   "when": "pre-result, after the first 44 rows",
+   "what": "the sealed campaign uses 48 worlds per salt instead of 96. The between-world SD of the primary contrast in the first rows is 0.09-0.12, so the realised MDE at n=96 is ~0.033, at or below SESOI 0.05. No threshold, arm, hypothesis or outcome rule changed.",
+   "row_changed": false,
+   "threshold_changed": false
+  },
+  {
+   "id": "D3",
+   "when": "pre-result",
+   "what": "the row/DB key used salt[-6:], which collides because both salts end in 2026-12-04; replaced by a SHA-256 prefix of the full salt. The collided checkpoints were discarded.",
+   "row_changed": false,
+   "threshold_changed": false
+  }
+ ]
+}
