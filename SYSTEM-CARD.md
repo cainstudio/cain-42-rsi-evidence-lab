@@ -22,7 +22,7 @@ external-benchmark line. It is a **lab**, not a product release and not an AGI c
 - Constructed microcosms for most studies; one external-benchmark line (E280).
 - Mostly deterministic agents, **not LLM agents**; the model-backed tracks are labelled.
 - Same team wrote tasks, evaluator and verifier.
-- **0 external attestations**; no third-party audit.
+- internal study; no third-party audit.
 - Evidence keys are self-generated: integrity, not external identity.
 
 ## Known failure modes (measured, not hypothetical)

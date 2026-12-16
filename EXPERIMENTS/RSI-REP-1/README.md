@@ -34,6 +34,6 @@ This points back to **selection/content discovery**, not representation depth.
 ## Limit
 
 Constructed permutation substrate; equal total library size (primitives + macros);
-same team wrote the engine and the verifier; **0 external attestations**.
+same team wrote the engine and the verifier; internal study.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.**

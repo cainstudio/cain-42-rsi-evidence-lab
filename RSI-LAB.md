@@ -47,7 +47,7 @@ reconciled. Then read `RESULTS.md` and notice the **0/120 public evaluation**.
 ## Honest header
 
 Constructed microcosms plus one external-benchmark line. Same team wrote tasks,
-evaluator and verifier. **0 external attestations.** No AGI, no open-ended RSI, no
+evaluator and verifier. **Internal study.** No AGI, no open-ended RSI, no
 superorganism capability claim.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.**

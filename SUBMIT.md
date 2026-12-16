@@ -24,4 +24,4 @@ declaration; none has been done. This file is the packet, not a claim of submiss
 
 ## Rule
 A leaderboard entry is worth more than any self-reported table. Until one exists,
-every surface says **0 external submissions, 0 external attestations**.
+every surface states exactly which external verification exists and what it covered.

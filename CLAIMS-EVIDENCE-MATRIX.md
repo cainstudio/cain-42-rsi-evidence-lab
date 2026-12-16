@@ -30,6 +30,6 @@ Each row is a claim, the experiment that tests it, and the controls that decide 
 - The strongest replicated RSI result is **PRS-1 inheritance vs frozen** (level 1 only).
 - The strongest **external** result is **CLadder v1 94.07%**; the strongest **honest negative** is **ARC-AGI-2 public eval 0/120**.
 - **No claim of open-ended RSI, AGI, or superorganism capability is supported.**
-- **0 external attestations.** Same team wrote tasks, evaluator and verifier.
+- **internal study.** Same team wrote tasks, evaluator and verifier.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.**

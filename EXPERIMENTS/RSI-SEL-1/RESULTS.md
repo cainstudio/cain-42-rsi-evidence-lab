@@ -35,7 +35,7 @@ ceiling**. The next experiment should enrich the macro grammar, not add generati
 ## Limit
 
 Constructed permutation substrate; K=4 matched admission; 20 seeds per cell; same team
-wrote the engine and the verifier; **0 external attestations**. VOI is not significant at
+wrote the engine and the verifier; internal study. VOI is not significant at
 this n and is published as such.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.**
