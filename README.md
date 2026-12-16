@@ -7,7 +7,7 @@ tested, what failed, and what a reviewer can re-run. The lab is deliberately bor
 about claims and precise about controls.
 
 **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.**
-Constructed microcosms plus one external-benchmark line. **0 external attestations.**
+Constructed microcosms plus one external-benchmark line. External verification of this repository: open.
 
 ## Start here
 
@@ -58,3 +58,6 @@ Team: Vincent Noriega (founder) and his two co-founders — never a one-person e
 ## Plain English
 
 - `PLAIN-ENGLISH.md` — what the scoped name actually means, with the analogy and the limits.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
